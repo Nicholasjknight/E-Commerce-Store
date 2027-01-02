@@ -1,7 +1,7 @@
 {
   "store": "ManCaves.Store",
   "url": "https://mancaves.store/",
-  "checkedAt": "2027-01-01T11:17:22.563Z",
+  "checkedAt": "2027-01-02T11:17:29.421Z",
   "health": {
     "status": 503,
     "ok": false,
@@ -28,7 +28,7 @@
     "catalogVerified": {
       "oldest": "2026-11-02T10:00:28.312Z",
       "newest": "2026-11-02T10:29:32.585Z",
-      "oldestAgeHours": 1441.3
+      "oldestAgeHours": 1465.3
     },
     "stockVerified": {
       "oldest": null,
@@ -49,7 +49,7 @@
     "claimWindowVerified": {
       "oldest": "2026-09-28T14:57:50.615Z",
       "newest": "2026-10-31T10:05:42.015Z",
-      "oldestAgeHours": 2276.3
+      "oldestAgeHours": 2300.3
     }
   },
   "crawl": {
